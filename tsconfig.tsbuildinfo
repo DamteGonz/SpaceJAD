@@ -1,0 +1,1 @@
+{"root":["./src/App.tsx","./src/Camera.tsx","./src/Card.tsx","./src/Finale.tsx","./src/api.ts","./src/main.tsx","./shared/game.test.ts","./shared/game.ts","./netlify/functions/api.mts","./netlify/functions/cleanup.mts","./netlify/functions/photo.mts","./netlify/lib/store.ts","./vite.config.ts"],"version":"5.9.3"}
